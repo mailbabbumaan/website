@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Naman Kaushik</title>
+<meta name="claude:search" content="A personal résumé website for a mechanical engineer looking for quality engineering work in Canada. Visitors read about education, work experience, certifications and how to get in touch. It looks like a clean engineering drawing sheet, with a dimensioned gear and a title block. Also a portfolio, CV page or personal homepage.">
+<meta name="description" content="Naman Kaushik — Mechanical engineer in Kingston, Ontario, looking for Quality Engineer roles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=Archivo+Narrow:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, precise, professional — a fresher engineer presenting himself well
+   IDEA: an engineering drawing sheet — border, title block, dimensioned part
+   PICTURE: a gear drawn in line work with dimensions and a GD&T control frame
+   COLOUR and TYPE: drafting white, ink black, grid grey, one signal orange; Archivo + Archivo Narrow
+   LAYOUT: hero sheet with title block, then sections as drawing "views" */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf8,#111312);--ink:light-dark(#141414,#ecece6);--mute:light-dark(#5d5f5c,#a3a59f);--line:light-dark(#d9d9d2,#2c2f2d);--grid:light-dark(#eeeee8,#1a1d1b);--acc:#ff5a1f;--card:light-dark(#ffffff,#171a18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px}
+h1,h2,h3{font-weight:800;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px)}h3{font-size:20px;line-height:1.25}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.narrow{font-family:"Archivo Narrow",Archivo,sans-serif;font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-size:18px}nav b span{color:var(--acc)}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;text-decoration:none;border-radius:6px;font-size:15px}
+nav a:hover,nav a:focus-visible{background:var(--grid);outline:none}
+</style>
+<nav><div class="wrap">
+  <b>Naman Kaushik<span>.</span></b>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<style>
+.hero{background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px}
+.sheet{border:2px solid var(--ink);background:var(--bg);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}
+.lead{padding:clamp(24px,4vw,52px);display:flex;flex-direction:column;justify-content:center;gap:20px;border-right:1px solid var(--ink)}
+.lead h1{font-size:clamp(40px,6vw,64px)}
+.lead p{margin:0;max-width:34em;color:var(--mute)}
+.lead .role{color:var(--ink);font-size:20px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:2px solid var(--ink);text-decoration:none;font-weight:600;transition:background .2s,color .2s}
+.btn.p{background:var(--ink);color:var(--bg)}
+.btn:hover,.btn:focus-visible{background:var(--acc);border-color:var(--acc);color:#fff;outline:none}
+.draw{position:relative;min-height:420px;display:grid;grid-template-rows:1fr auto}
+.draw svg{width:100%;height:100%;display:block}
+.tb{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);font-size:13px}
+.tb div{padding:8px 12px;border-left:1px solid var(--ink)}.tb div:first-child{border-left:0}
+.tb small{display:block;color:var(--mute);font-size:13px}
+.tb strong{font-family:"Archivo Narrow",sans-serif;font-size:15px}
+.gear{transform-origin:260px 210px;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:800px){.sheet{grid-template-columns:1fr}.lead{border-right:0;border-bottom:1px solid var(--ink)}.draw{min-height:340px}.tb{grid-template-columns:repeat(2,minmax(0,1fr))}.tb div:nth-child(3){border-left:0}.tb div:nth-child(n+3){border-top:1px solid var(--ink)}}
+</style>
+<header class="hero band"><div class="wrap sheet">
+  <div class="lead">
+    <h1>Naman Kaushik</h1>
+    <p class="role">Mechanical engineer · Quality Engineer (entry level)</p>
+    <p>Master’s in Mechanical Engineering and a Mechanical Technician diploma from St. Lawrence College. Based in Kingston, Ontario, and looking for my first quality engineering role in Canada.</p>
+    <div class="cta">
+      <a class="btn p" href="#contact">Get in touch</a>
+      <a class="btn" href="#experience">See experience</a>
+    </div>
+  </div>
+  <div class="draw">
+    <svg viewBox="0 0 520 420" role="img" aria-label="Line drawing of a gear with dimensions and a tolerance frame">
+      <defs>
+        <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 1 10 5 0 9z" fill="currentColor"/></marker>
+      </defs>
+      <g fill="none" stroke="currentColor" style="color:var(--ink)">
+        <!-- centre lines -->
+        <g stroke="var(--mute)" stroke-width="1" stroke-dasharray="14 4 3 4">
+          <line x1="90" y1="210" x2="430" y2="210"/><line x1="260" y1="40" x2="260" y2="380"/>
+        </g>
+        <g class="gear" stroke-width="2">
+          <path id="g" d=""/>
+          <circle cx="260" cy="210" r="96" stroke-width="1" stroke-dasharray="6 4" stroke="var(--mute)"/>
+          <circle cx="260" cy="210" r="46"/>
+          <circle cx="260" cy="210" r="22"/>
+          <rect x="254" y="182" width="12" height="9" />
+        </g>
+        <!-- diameter dimension -->
+        <g stroke-width="1" style="color:var(--mute)">
+          <line x1="140" y1="210" x2="140" y2="372"/><line x1="380" y1="210" x2="380" y2="372"/>
+          <line x1="146" y1="362" x2="374" y2="362" marker-start="url(#ar)" marker-end="url(#ar)" stroke="currentColor"/>
+        </g>
+        <!-- bore leader -->
+        <line x1="276" y1="194" x2="380" y2="96" stroke-width="1" style="color:var(--acc)" stroke="currentColor" marker-start="url(#ar)"/>
+        <line x1="380" y1="96" x2="430" y2="96" stroke-width="1" stroke="var(--acc)"/>
+        <!-- GD&T frame -->
+        <g stroke-width="1.5"><rect x="34" y="52" width="132" height="30" fill="var(--card)"/><line x1="66" y1="52" x2="66" y2="82"/><line x1="134" y1="52" x2="134" y2="82"/></g>
+        <circle cx="50" cy="67" r="9" stroke-width="1.5"/><circle cx="50" cy="67" r="4" stroke-width="1.5"/>
+      </g>
+      <g font-family="Archivo Narrow, sans-serif" font-size="15" fill="var(--ink)">
+        <rect x="222" y="350" width="76" height="22" fill="var(--bg)"/>
+        <text x="260" y="366" text-anchor="middle">Ø 240.00</text>
+        <text x="384" y="90" fill="var(--acc)" font-weight="600">Ø 44 H7</text>
+        <text x="100" y="72" text-anchor="middle">0.02</text>
+        <text x="150" y="72" text-anchor="middle">A</text>
+        <text x="34" y="104" fill="var(--mute)" font-size="13">Concentricity to datum A</text>
+      </g>
+    </svg>
+    <div class="tb">
+      <div><small>Drawn by</small><strong>N. Kaushik</strong></div>
+      <div><small>Discipline</small><strong>Mechanical</strong></div>
+      <div><small>Focus</small><strong>Quality</strong></div>
+      <div><small>Location</small><strong>Kingston, ON</strong></div>
+    </div>
+  </div>
+</div></header>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,72px);align-items:start}
+.two p{margin:0 0 14px;max-width:62ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);padding:6px 12px;font-size:15px;background:var(--card)}
+@media(max-width:800px){.two{grid-template-columns:1fr}}
+</style>
+<section id="about" class="band"><div class="wrap two">
+  <h2>About me</h2>
+  <div>
+    <p>I’m a mechanical engineer with a Master’s degree and hands-on technician training from St. Lawrence College in Kingston. I’m aiming to start my career as a Quality Engineer — making sure parts and processes meet spec, and finding out why when they don’t.</p>
+    <p>Alongside my studies I’ve worked in licensed security and in fast-paced service roles across Kingston and Toronto. That work taught me to follow procedure exactly, write clear reports, work alone responsibly and stay calm under pressure.</p>
+    <ul class="chips">
+      <li>Quality engineering</li><li>Automation</li><li>Robotics</li><li>Sustainable energy</li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+#experience{background:var(--card);border-block:1px solid var(--line)}
+.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:32px;border-top:2px solid var(--ink)}
+.job{padding:24px 24px 24px 0;border-bottom:1px solid var(--line)}
+.job:nth-child(even){padding-left:24px;border-left:1px solid var(--line)}
+.job .org{color:var(--acc);font-size:15px;margin-bottom:6px}
+.job p{margin:8px 0 0;color:var(--mute);font-size:16px}
+@media(max-width:800px){.jobs{grid-template-columns:1fr}.job,.job:nth-child(even){padding:20px 0;border-left:0}}
+</style>
+<section id="experience" class="band"><div class="wrap">
+  <h2>Experience</h2>
+  <div class="jobs" id="jobs"></div>
+</div></section>
+
+<style>
+.edu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
+.card{border:1px solid var(--line);background:var(--card);padding:24px;display:flex;flex-direction:column;gap:8px}
+.card .k{color:var(--acc);font-size:15px}
+.card p{margin:0;color:var(--mute);font-size:16px}
+@media(max-width:900px){.edu{grid-template-columns:1fr}}
+</style>
+<section id="education" class="band"><div class="wrap">
+  <h2>Education and certifications</h2>
+  <div class="edu">
+    <div class="card"><span class="k narrow">Degree</span><h3>Master’s in Mechanical Engineering</h3></div>
+    <div class="card"><span class="k narrow">Diploma</span><h3>Mechanical Technician</h3><p>St. Lawrence College, Kingston, Ontario</p></div>
+    <div class="card"><span class="k narrow">Certifications</span><h3>Ontario Security Guard Licence</h3><p>Use of Force · MOAB (scored 100%)</p></div>
+  </div>
+</div></section>
+
+<style>
+#contact{background:var(--ink);color:var(--bg)}
+#contact .two p{color:color-mix(in srgb,var(--bg) 75%,var(--ink))}
+.links{display:grid;gap:12px}
+.links a,.links div{display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px;padding:0 20px;border:1px solid color-mix(in srgb,var(--bg) 35%,var(--ink));text-decoration:none;flex-wrap:wrap}
+.links a:hover,.links a:focus-visible{border-color:var(--acc);outline:none}
+.links span:last-child{color:var(--acc);overflow-wrap:anywhere}
+footer{padding:24px max(5vw,16px);font-size:14px;color:var(--mute);text-align:center}
+</style>
+<section id="contact" class="band"><div class="wrap two">
+  <div><h2>Let’s talk</h2><p style="margin-top:16px">Open to Quality Engineer, Quality Technician and mechanical roles in Ontario. I’m happy to share my full résumé on request.</p></div>
+  <div class="links">
+    <!-- EDIT: replace with your real email address -->
+    <a href="mailto:you@example.com"><span>Email</span><span>you@example.com</span></a>
+    <!-- EDIT: replace with your LinkedIn profile link -->
+    <a href="https://www.linkedin.com/"><span>LinkedIn</span><span>linkedin.com/in/your-profile</span></a>
+    <div><span>Based in</span><span>Kingston, Ontario, Canada</span></div>
+  </div>
+</div></section>
+<footer>© <span id="yr"></span> Naman Kaushik · itzkaushiknaman.cv</footer>
+
+<script>{
+  const jobs=[
+    {org:"Paladin Security",role:"Security Guard (Casual)",d:"Single-guard post at a commercial insurance site: CCTV monitoring, hourly patrols and lone-worker check-ins."},
+    {org:"City of Kingston",role:"Event Staff (Casual)",d:"Weekend event work for the City."},
+    {org:"Anytime Protection Services",role:"Security Officer",d:"Assigned to banking sites in downtown Kingston, including CIBC and RBC."},
+    {org:"Kewley Security",role:"Security Officer",d:"Large-event security at Veld Festival, Queen’s football and Boots & Hearts."},
+    {org:"McDonald’s Canada",role:"Night Crew Member",d:"Overnight kitchen and maintenance crew, Division St., Kingston."}
+  ];
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  document.getElementById('jobs').innerHTML=jobs.map(j=>`<div class="job"><div class="org narrow">${esc(j.org)}</div><h3>${esc(j.role)}</h3><p>${esc(j.d)}</p></div>`).join('');
+  // gear outline
+  const cx=260,cy=210,n=18,ro=120,ri=104;let d="";
+  for(let i=0;i<n;i++){const a=i*2*Math.PI/n,s=Math.PI/n;
+    const pts=[[ri,a-s*0.5],[ro,a-s*0.28],[ro,a+s*0.28],[ri,a+s*0.5],[ri,a+s*1.5]];
+    pts.forEach(([r,t],k)=>{const x=(cx+r*Math.cos(t)).toFixed(1),y=(cy+r*Math.sin(t)).toFixed(1);d+=(i===0&&k===0?"M":"L")+x+" "+y+" "});}
+  document.getElementById('g').setAttribute('d',d+"Z");
+  document.getElementById('yr').textContent=new Date().getFullYear();
+}</script>
+</body>
+</html>
